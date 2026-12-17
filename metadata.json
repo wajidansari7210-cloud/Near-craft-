@@ -1,0 +1,10 @@
+{
+  "name": "NearCraft — Hyperlocal Business Platform",
+  "description": "Connect directly with verified neighborhood shops, artisan kitchens, clinics, and service studios near you.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "NearCraft — Hyperlocal Business Platform",
+  "short_name": "NearCraft",
+  "description": "Connect directly with verified neighborhood shops, artisan kitchens, clinics, and service studios near you.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#047857",
+  "background_color": "#fafafa",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
